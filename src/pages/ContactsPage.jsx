@@ -22,7 +22,7 @@ export default function ContactsPage({ onOpenContact }) {
             <span className="card-num">02</span>
             <div>
               <div className="card-title">Локация</div>
-              <p className="subpage-card-text">г. Казань, Университет</p>
+              <p className="subpage-card-text">г. Казань, ул. Карла Маркса, 72</p>
             </div>
           </div>
           <div className="feature-card">
